@@ -3,6 +3,6 @@
 ## Content
 
 ### Basic Concepts
-- Capatal Expenses VS Operating Expenses
+- [Capital Expenses VS Operating Expenses](https://github.com/Gattonius/azure-fundamentals-docs/wiki/Capital-expenses-vs.-operating-expenses)
 - Subscriptions, Management Groups and Resources
 - Azure Resource Manager

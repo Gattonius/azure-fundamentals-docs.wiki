@@ -5,7 +5,7 @@
         - Access control boundary: access-management policies applied at the subscription level so that separate subscriptions can be createde to reflect different organizational structures
     - Maximum number of Azure ExpressRoute circuits per subscription is 10
 
-![Billing structure](./Images/billing-structure-overview-expanded.png)
+![Billing structure](https://github.com/Gattonius/azure-fundamentals-docs/blob/main/Images/billing-structure-overview-expanded.png)
 
 - **Management groups**
     - Level of scope above subscriptions

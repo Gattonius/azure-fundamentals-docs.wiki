@@ -1,8 +1,0 @@
-- **Capital Expenditure (CapEx)**
-    - is the up-front spending of money on physical infrastructure, and then deducting that up-front expense over time. The up-front cost from CapEx has a value that reduces over time.
-    - requires significant up-front financial costs
-    - ongoing maintenance and support expenditures
-- **Operational Expenditure (OpEx)**
-    - is spending money on services or products now, and being billed for them now. You can deduct this expense in the same year you spend it. There is no up-front cost, as you pay for a service or product as you use it.
-    - consumption-based model like Cloud Services
-    - has a direct impact on net profit, taxable income, and the associated expenses on the balance sheet
